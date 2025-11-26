@@ -1,0 +1,21 @@
+{
+    "name": "vovchikmusulman/validator",
+    "description": "A simple validation library",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "VovchikMusulman",
+            "email": "slavaatam83@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "php": "^7.4 | ^8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Validators\\": "src/"
+        }
+    }
+}
